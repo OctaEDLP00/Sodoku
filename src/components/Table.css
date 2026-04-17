@@ -1,0 +1,75 @@
+:host {
+    --font-monospace: "Courier New", Courier, monospace;
+    --font-inter: "Inter Variable", sans-serif;
+    --font-cascadia: "Cascadia Code Variable", sans-serif;
+    --font-serif: "Times New Roman", Times, serif;
+
+    font-family: var(--font-cascadia);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.input {
+    height: 72px;
+    width: 72px;
+    padding: 0;
+    font-size: 2.5rem;
+    text-align: center;
+    caret-color: transparent;
+}
+
+.input2 {
+    grid-column-start: 1;
+    grid-row-start: 2;
+}
+
+.input3 {
+    grid-column-start: 1;
+    grid-row-start: 3;
+}
+
+.input4 {
+    grid-column-start: 2;
+    grid-row-start: 1;
+}
+
+.input5 {
+    grid-column-start: 2;
+    grid-row-start: 2;
+}
+
+.input6 {
+    grid-column-start: 2;
+    grid-row-start: 3;
+}
+
+.input7 {
+    grid-column-start: 3;
+    grid-row-start: 1;
+}
+
+.input8 {
+    grid-column-start: 3;
+    grid-row-start: 2;
+}
+
+/* sm */
+@media (width >= 40rem) {
+}
+
+/* md */
+@media (width >= 48rem) {
+}
+
+/* lg */
+@media (width >= 64rem) {
+}
+
+/* xl */
+@media (width >= 80rem) {
+}
+
+/* 2xl */
+@media (width >= 96rem) {
+}

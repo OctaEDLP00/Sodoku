@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+    --font-monospace: "Courier New", Courier, monospace;
+    --font-inter: "Inter Variable", sans-serif;
+    --font-cascadia: "Cascadia Code Variable", sans-serif;
+    --font-serif: "Times New Roman", Times, serif;
+
+    /* Base */
+    --color-background: light-dark(#a5a9bc, #151515);
+    --color-foreground: light-dark(#151515, #a5a9bc);
+
+    /* Instagram / Primary */
+    --color-instagram: light-dark(#515ecf, #343c8f);
+    /* Hover */
+    --color-instagram-hover: light-dark(#4653bf, #2f367a);
+    /* Active / Pressed */
+    --color-instagram-active: light-dark(#3f49a8, #2a2f6f);
+    /* Focus */
+    --color-instagram-focus: light-dark(#4653bf, #2f367a);
+    --color-instagram-focus-ring: light-dark(
+        rgba(81, 94, 207, 0.4),
+        rgba(52, 60, 143, 0.6)
+    );
+
+    /* GitHub / Primary */
+    --color-github: light-dark(#24292f, #e6edf3);
+    /* Hover */
+    --color-github-hover: light-dark(#1b1f23, #f0f6fc);
+    /* Active / Pressed */
+    --color-github-active: light-dark(#161b22, #ffffff);
+    /* Focus */
+    --color-github-focus: light-dark(#1b1f23, #f0f6fc);
+    --color-github-focus-ring: light-dark(
+        rgba(36, 41, 47, 0.35),
+        rgba(230, 237, 243, 0.6)
+    );
+}

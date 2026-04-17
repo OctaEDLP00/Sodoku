@@ -1,0 +1,28 @@
+{
+  "name": "sodoku",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vite": "7.3.1",
+    "oxlint": "1.42.0",
+    "oxfmt": "0.27.0"
+  },
+  "dependencies": {
+    "tailwindcss": "4.1.18",
+    "@tailwindcss/vite": "4.1.18",
+    "@fontsource-variable/cascadia-code": "5.2.2",
+    "@fontsource-variable/inter": "5.2.8",
+    "@github/relative-time-element": "5.0.0"
+  }
+}

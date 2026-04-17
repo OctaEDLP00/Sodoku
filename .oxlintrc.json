@@ -1,0 +1,40 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "ignorePatterns": [],
+  "categories": {
+    "correctness": "allow",
+    "nursery": "allow",
+    "pedantic": "allow",
+    "perf": "allow",
+    "restriction": "allow",
+    "style": "allow",
+    "suspicious": "allow"
+  },
+  "env": {
+    "builtin": true,
+    "node": true,
+    "es2016": true,
+    "browser": true,
+    "shared-node-browser": true
+  },
+  "globals": {},
+  "plugins": ["typescript", "jsdoc", "oxc"],
+  "rules": {
+    "unicorn/no-new-array": "error"
+  },
+  "settings": {
+    "jsdoc": {
+      "ignorePrivate": false,
+      "ignoreInternal": false,
+      "ignoreReplacesDocs": true,
+      "overrideReplacesDocs": true,
+      "augmentsExtendsReplacesDocs": false,
+      "implementsReplacesDocs": false,
+      "exemptDestructuredRootsFromChecks": false,
+      "tagNamePreference": {}
+    },
+    "vitest": {
+      "typecheck": false
+    }
+  }
+}

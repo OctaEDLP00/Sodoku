@@ -1,0 +1,23 @@
+:host > div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 8px;
+    padding: 1rem 1.5rem;
+}
+
+/* sm */
+@media (width >= 40rem) {
+}
+/* md */
+@media (width >= 48rem) {
+}
+/* lg */
+@media (width >= 64rem) {
+}
+/* xl */
+@media (width >= 80rem) {
+}
+/* 2xl */
+@media (width >= 96rem) {
+}
